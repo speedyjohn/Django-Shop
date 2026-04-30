@@ -1,0 +1,31 @@
+# Django & DRF
+Django>=5.1,<5.2
+djangorestframework>=3.15,<3.16
+djangorestframework-simplejwt>=5.3,<6.0
+django-filter>=24.3
+django-cors-headers>=4.4
+drf-spectacular>=0.27
+
+# Configuration
+django-environ>=0.11
+
+# Database & Cache
+psycopg[binary]>=3.2
+redis>=5.0
+django-redis>=5.4
+
+# Celery
+celery>=5.4,<6.0
+
+# Files & Media
+Pillow>=10.4
+
+# Data import
+pandas>=2.2
+openpyxl>=3.1
+
+# Password hashing
+argon2-cffi>=23.1
+
+# WSGI
+gunicorn>=23.0

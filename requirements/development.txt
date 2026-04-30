@@ -1,0 +1,23 @@
+-r base.txt
+
+# Linters & formatters
+black>=24.8
+ruff>=0.6
+mypy>=1.11
+django-stubs[compatible-mypy]>=5.0
+djangorestframework-stubs[compatible-mypy]>=3.15
+
+# Testing
+pytest>=8.3
+pytest-django>=4.9
+pytest-cov>=5.0
+pytest-mock>=3.14
+factory-boy>=3.3
+faker>=28.0
+
+# Pre-commit
+pre-commit>=3.8
+
+# Debug
+django-debug-toolbar>=4.4
+ipython>=8.27
